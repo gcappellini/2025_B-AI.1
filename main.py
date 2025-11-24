@@ -12,3 +12,4 @@ values = data[:, 2]   # u_matlab
 # Create chain graph with 100 nodes
 G = nx.path_graph(100)
 
+# Costruire una nn semplice: 2 input (x, t), hidden layers, 1 output (T predetta). allenarla su una parte dei dati di matlab (80%), e poi testarla sul resto dei dati (20%)
