@@ -12,7 +12,7 @@ This project demonstrates a simple supervised regression task on a chain graph u
 ### 2. Clone or Download This Repository
 - Open a terminal and run:
   ```sh
-  git clone <repository-url>
+  git clone https://github.com/gcappellini/2025_B-AI.1.git
   ```
   Or download the ZIP and extract it.
 
